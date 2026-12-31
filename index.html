@@ -599,6 +599,26 @@ footer{padding:44px 0 60px}
 .sec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:44px}
 .sec-grid article{border-radius:28px;padding:30px;background:rgba(255,255,255,.75);color:#1f2430}
 .sec-grid h3{margin:0 0 10px;font-size:24px}.sec-grid p{line-height:1.6;color:rgba(31,36,48,.78)}
+
+/* Dec31 contrast fixes */
+#services .fcard h3,#services .fcard p{color:#14161d!important}
+#services .fcard .n{color:#8b0000}
+#services .lead,#services .eyebrow{color:#fff!important;opacity:1}
+#services .grey{opacity:.88!important}
+.ba article{background:#14161d;color:#fff}
+.ba h3{color:#fff}.ba p{color:rgba(255,255,255,.88);opacity:1}.ba .lbl{opacity:.75}
+.sec-grid h3{color:#14161d}
+#teammates .cap{color:#33363f;font-weight:550}
+.nav .cta{display:inline-flex!important}
+@media(max-width:900px){.nav .cta{padding:8px 14px;font-size:14px;margin-left:auto}.burger{margin-left:8px}}
+#bots .cell img.botimg{position:absolute;inset:auto;top:14px;right:14px;width:96px;height:96px;object-fit:contain;z-index:0;filter:drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+#bots .cell.big img.botimg{width:170px;height:170px}
+#bots .cell h3,#bots .cell p{position:relative;z-index:1;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+#bots .cell.sun{background:linear-gradient(140deg,#b45309,#7c2d12)}
+.haul{min-height:0!important;padding:56px 20px!important;background:#0b0b0f!important}
+.haul-truck{display:none!important}
+.haul-mark{background:transparent!important;box-shadow:none!important;width:44px;height:44px}
+.haul-mark img{height:40px;width:40px;object-fit:contain;border-radius:10px}
 </style></head><body>
 <nav class="nav"><a class="brand" href="#top"><img src="https://ceyo.si/favicon.ico" alt="Ceyo">Ceyo</a>
 <div class="links"><a href="#teammates">Teammates</a><a href="#services">What bots do</a><a href="#bots">Bots</a><a href="#security">Security</a></div>
@@ -639,7 +659,7 @@ footer{padding:44px 0 60px}
 <p class="eyebrow">Jobs</p>
 <h2>Start with a bot<br><span class="grey">that knows the job.</span></h2>
 <p class="lead">Don't start from a blank chat. Pick a bot, give it work.</p>
-<div class="bento"><article class="cell big" style="--dc:#ec4899;--ddeep:#831843;--i:0"><h3>Ceyo</h3><p>Your main bot. Directs the team and carries the project.</p></article><article class="cell wide" style="--dc:#2563eb;--ddeep:#172554;--i:1"><h3>Anchor</h3><p>Steady and grounded. Keeps plans realistic and on track.</p></article><article class="cell grad g-purple" style="--dc:#9333ea;--ddeep:#581c87;--i:2"><h3>Challenger</h3><p>Pushes back on weak ideas and sharpens your thinking.</p></article><article class="cell" style="--dc:#f97316;--ddeep:#7c2d12;--i:3"><h3>Quietflame</h3><p>Calm focus for deep work, writing and reflection.</p></article><article class="cell wide" style="--dc:#0ea5e9;--ddeep:#0c3a5e;--i:4"><h3>Stargazer</h3><p>Big-picture vision, ideas and where things could go.</p></article><article class="cell" style="--dc:#ef4444;--ddeep:#7f1d1d;--i:5"><h3>Storyweaver</h3><p>Stories, scripts and content with a real voice.</p></article><article class="cell grad g-blue" style="--dc:#6366f1;--ddeep:#312e81;--i:6"><h3>Sunbeam</h3><p>Warm, bright help for everyday tasks and learning.</p></article><article class="cell wide grad g-indigo" style="--dc:#d946ef;--ddeep:#701a75;--i:7"><h3>Wanderer</h3><p>Explores options, places and paths you had not considered.</p></article><article class="cell wide" style="--dc:#0369a1;--ddeep:#082f49;--i:8"><h3>Wildcard</h3><p>Unexpected angles and bold moves when you are stuck.</p></article></div>
+<div class="bento"><article class="cell big" style="--dc:#ec4899;--ddeep:#831843;--i:0"><img class="botimg" src="media/bot-ceyo.webp" alt="Ceyo"><h3>Ceyo</h3><p>Your main bot. Directs the team and carries the project.</p></article><article class="cell wide" style="--dc:#2563eb;--ddeep:#172554;--i:1"><img class="botimg" src="media/bot-anchor.webp" alt="Anchor"><h3>Anchor</h3><p>Steady and grounded. Keeps plans realistic and on track.</p></article><article class="cell grad g-purple" style="--dc:#9333ea;--ddeep:#581c87;--i:2"><img class="botimg" src="media/bot-challenger.webp" alt="Challenger"><h3>Challenger</h3><p>Pushes back on weak ideas and sharpens your thinking.</p></article><article class="cell" style="--dc:#f97316;--ddeep:#7c2d12;--i:3"><img class="botimg" src="media/bot-quietflame.webp" alt="Quietflame"><h3>Quietflame</h3><p>Calm focus for deep work, writing and reflection.</p></article><article class="cell wide" style="--dc:#0ea5e9;--ddeep:#0c3a5e;--i:4"><img class="botimg" src="media/bot-stargazer.webp" alt="Stargazer"><h3>Stargazer</h3><p>Big-picture vision, ideas and where things could go.</p></article><article class="cell" style="--dc:#ef4444;--ddeep:#7f1d1d;--i:5"><img class="botimg" src="media/bot-storyweaver.webp" alt="Storyweaver"><h3>Storyweaver</h3><p>Stories, scripts and content with a real voice.</p></article><article class="cell grad sun" style="--dc:#f59e0b;--ddeep:#312e81;--i:6"><img class="botimg" src="media/bot-sunbeam.webp" alt="Sunbeam"><h3>Sunbeam</h3><p>Warm, bright help for everyday tasks and learning.</p></article><article class="cell wide grad g-indigo" style="--dc:#d946ef;--ddeep:#701a75;--i:7"><img class="botimg" src="media/bot-wanderer.webp" alt="Wanderer"><h3>Wanderer</h3><p>Explores options, places and paths you had not considered.</p></article><article class="cell wide" style="--dc:#0369a1;--ddeep:#082f49;--i:8"><img class="botimg" src="media/bot-wildcard.webp" alt="Wildcard"><h3>Wildcard</h3><p>Unexpected angles and bold moves when you are stuck.</p></article></div>
 </div></section>
 
 <section id="security"><div class="wrap">
@@ -664,6 +684,7 @@ footer{padding:44px 0 60px}
 <div class="haul-brand"><span class="haul-mark"><img src="https://ceyo.si/favicon.ico" alt="Ceyo logo"></span><span class="haul-name">Ceyo</span></div>
 <div class="haul-cols">
 <nav class="haul-col" aria-label="Product"><h3>Product</h3><a href="#teammates">Teammates</a><a href="#services">What bots do</a><a href="#bots">Bots</a><a href="#security">Security</a></nav>
+<nav class="haul-col" aria-label="Legal"><h3>Legal</h3><a href="https://ceyo.si/privacy">Privacy</a><a href="https://ceyo.si/terms">Terms</a><a href="https://ceyo.si/refund">Refund</a></nav>
 <nav class="haul-col" aria-label="Start"><h3>Start</h3><a href="https://web.ceyo.si/settings/plans">Start for $1</a><a href="mailto:hello@ceyo.si">hello@ceyo.si</a></nav>
 </div>
 </div>
